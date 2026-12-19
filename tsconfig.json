@@ -1,0 +1,1 @@
+{"compilerOptions":{"esModuleInterop":true,"lib":["es2015"],"module":"commonjs","target":"es6","typeRoots":["./node_modules/@types"],"types":["mocha","chai"]}}
